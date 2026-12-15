@@ -84,7 +84,8 @@ obs-stream-optimizer/
     └── references/
         ├── video-encode.md                    # Platform × GPU × bandwidth, recording/replay split, game capture
         ├── audio-mix.md                       # 48kHz, mic chain, measured test-recording mix, VOD track
-        └── troubleshoot-safety.md             # 3-layer lag diagnosis, network tuning, camera, panic mute
+        ├── troubleshoot-safety.md             # 3-layer lag diagnosis, network tuning, camera, panic mute
+        └── share-summary.md                   # Optional anonymized SNS share summary (only if requested)
 ```
 
 *(The skill files are written in Japanese, which frontier AI agents such as Gemini 4 Neon, Claude, and Codex natively understand and apply in English or any other language you chat in.)*

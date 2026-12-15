@@ -84,7 +84,8 @@ obs-stream-optimizer/
     └── references/
         ├── video-encode.md                    # 配信先 × GPU × 回線・録画/リプレイ分離・ゲームキャプチャ
         ├── audio-mix.md                       # 48kHz・マイクチェーン・テスト録画実測ミックス・VOD
-        └── troubleshoot-safety.md             # 遅延3層切り分け・ネット最適化・カメラ・パニック無音化
+        ├── troubleshoot-safety.md             # 遅延3層切り分け・ネット最適化・カメラ・パニック無音化
+        └── share-summary.md                   # 改善結果の匿名SNS共有メモ作成（希望時のみ）
 ```
 
 > **AI エージェント向け案内（For AI Agents）**  

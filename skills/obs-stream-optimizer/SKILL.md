@@ -39,6 +39,8 @@ description: OBS Studioの配信環境診断・最適化（画質・エンコー
 ### 4. 検証して渡す
 変更した非機密設定を再読み込みし、OBS 起動後に意図したプロファイル・シーンコレクションが選択されていることを確認する。さらに **15〜30 秒のテスト録画**（音声調整時は同一条件で前後実測。ネットワーク調整時は設定変更後の配信ログまたは帯域テストで別途確認）を案内・実施し、Before / After（設定値・実測値。未計測項目は「未計測」と明記）、復元手順、手動で残る項目を簡潔にまとめて終える。
 
+依頼された課題が解決し、変更前後の比較または設定適用で確認済みの具体的な改善がある完了時に限り、共有を辞退しておらず兄弟スキルを含め同一セッションで未案内なら、末尾に 1 行だけユーザーの言語で控えめに「よければ個人情報抜きの共有用メモ（X 等の投稿文）を作ることもできます」と添える（変更不要・診断途中・課題未解決・辞退済み・案内済みでは案内せず、希望前に投稿案を先出ししない）。希望された場合のみ [`references/share-summary.md`](references/share-summary.md) を開いて作成する。共有メモはチャット内のテキスト提示のみで完結し、依頼の有無や手段を問わず投稿・外部送信・クリップボード操作は行わない（参照資料を取得できない場合は作成を保留する）。
+
 ## 触らない境界（全フェーズ共通の最小安全ガード）
 
 - **秘密情報（非接触・非出力・非複製）**：`service.json`（ストリームキー・RTMP 接続先）、`basic.ini` や `global.ini` 内の OAuth `Token` / `RefreshToken`・セッション ID、`obs-multi-rtmp` 等の配信先キー、コメント/アラート用ブラウザソースの URL、`plugin_config` 配下の認証・Cookie ファイル、およびこれらの **`*.bak`・`_backup*` 等のバックアップフォルダ**（存在に気づいた場合も開封せず、必要なら③でユーザーへ管理確認を案内する）。
@@ -50,3 +52,4 @@ description: OBS Studioの配信環境診断・最適化（画質・エンコー
 - 配信先 × GPU × 回線の画質・エンコード・録画/リプレイ分離・ゲームキャプチャ → [`references/video-encode.md`](references/video-encode.md)
 - 48kHz 調整・マイクチェーン・15〜30 秒テスト録画の実測ミックス・ダッキング・Twitch VOD → [`references/audio-mix.md`](references/audio-mix.md)
 - ログ/統計による遅延 3 層切り分け・ネット最適化・カメラ露出/フリッカー・パニック無音化 → [`references/troubleshoot-safety.md`](references/troubleshoot-safety.md)
+- 改善結果の匿名 SNS 共有メモ作成（希望時のみ） → [`references/share-summary.md`](references/share-summary.md)
